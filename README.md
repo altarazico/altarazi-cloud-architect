@@ -1,4 +1,4 @@
-# Ramzi Tarazi
+# Ramzi AlTarazi
 
 OCI Architect & Developer specializing in Java-based cloud systems on Oracle Cloud Infrastructure.
 
